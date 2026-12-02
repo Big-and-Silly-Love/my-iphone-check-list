@@ -1,6 +1,6 @@
 // Offline support. The page itself always comes from the network when online (so updates
 // show straight away) and falls back to the saved copy offline. Icons etc. come from cache.
-const CACHE = 'shot-list-v3';
+const CACHE = 'shot-list-v4';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f =>
